@@ -50,11 +50,11 @@ Neural differential equations model how systems evolve in continuous time. The t
 
 <div class="row row-cols-1 row-cols-md-2 g-3">
   <div class="col mb-3">
-    <a href="{{ '/ksc-2026/' | relative_url }}" aria-labelledby="ksc-tutorial-title" style="text-decoration: none; color: inherit;">
+    <a href="{{ '/guide/' | relative_url }}" aria-labelledby="nde-guide-title" style="text-decoration: none; color: inherit;">
       <div class="card h-100 hoverable border">
         <div class="card-body">
-          <h3 id="ksc-tutorial-title" class="card-title h4">KSC 2026 Tutorial</h3>
-          <p class="card-text text-muted">Continuous-time modeling, irregular observations, and generative models.</p>
+          <h3 id="nde-guide-title" class="card-title h4">A Practical Guide to Neural Differential Equations</h3>
+          <p class="card-text text-muted">Eight demos for self-study on continuous-time modeling, irregular observations, and generative models.</p>
         </div>
       </div>
     </a>

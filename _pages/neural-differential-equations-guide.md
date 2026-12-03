@@ -1,12 +1,12 @@
 ---
 layout: page
 title: A Practical Guide to Neural Differential Equations
-seo_title: A Practical Guide to Neural Differential Equations (KSC 2026)
-description: A KSC 2026 tutorial with eight demos on neural ODEs, CDEs, SDEs, irregular observations, continuous-time generative modeling, and state-space models.
-permalink: /ksc-2026/
+seo_title: A Practical Guide to Neural Differential Equations
+description: A self-study guide with eight demos on neural ODEs, CDEs, SDEs, irregular observations, continuous-time generative modeling, and state-space models.
+permalink: /guide/
 nav: true
 nav_order: 0
-nav_title: KSC 2026
+nav_title: Practical Guide
 _styles: |
   .ksc-demo-grid {
     display: grid;
@@ -69,11 +69,13 @@ _styles: |
 }
 </script>
 
-**KSC 2026 Tutorial** · YongKyung Oh (Pusan National University)
+YongKyung Oh · Pusan National University
 
-## Abstract
+These materials were prepared for a KSC 2026 tutorial. The session was canceled, and the guide and demos are available for self-study.
 
-Neural differential equations use neural networks to model dynamics in continuous time. This tutorial covers Neural ODEs, CDEs, and SDEs, with applications to irregular clinical and sensor observations, physical and biological systems, and generative modeling. Short code examples illustrate how to train and solve these models. The tutorial closes with practical guidance on choosing a model for a given application.
+## Overview {#abstract}
+
+Neural differential equations use neural networks to model dynamics in continuous time. This guide covers neural ODEs, CDEs, and SDEs for irregular observations, dynamical systems, and generative modeling. Eight visual demos illustrate how observation times, solvers, and model choices affect the result.
 
 ## Learning a Vector Field
 
@@ -132,7 +134,6 @@ Start with the structure of the problem. An ODE can describe deterministic dynam
 
 ## Resources
 
-- [KSC 2026 program](https://www.kiise.or.kr/conference/main/getContent.do?CC=ksc&CS=2026&PARENT_ID=011100&content_no=2594)
 - [CIKM 2025 tutorial on continuous-time modeling](https://nde-for-ts.github.io/cikm-2025/), for background on ODEs, CDEs, and SDEs.
 - [IJCAI 2025 review of neural differential equations for time series]({{ '/ijcai-2025/' | relative_url }}), for theory, numerical methods, and benchmarks.
 
