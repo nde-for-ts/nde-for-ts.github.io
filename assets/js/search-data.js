@@ -11,10 +11,10 @@ ninja.data = [{
     },
   },{id: "nav-a-practical-guide-to-neural-differential-equations",
           title: "A Practical Guide to Neural Differential Equations",
-          description: "A KSC 2026 tutorial with eight demos on neural ODEs, CDEs, SDEs, irregular observations, continuous-time generative modeling, and state-space models.",
+          description: "A self-study guide with eight demos on neural ODEs, CDEs, SDEs, irregular observations, continuous-time generative modeling, and state-space models.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/ksc-2026/";
+            window.location.href = "/guide/";
           },
         },{id: "nav-tutorial",
           title: "Tutorial",
