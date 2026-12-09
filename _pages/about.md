@@ -40,12 +40,6 @@ keywords: "neural differential equations, NODE, NCDE, NSDE, continuous-time dyna
 }
 </script>
 
-## Overview
-
-Neural differential equations model how systems evolve in continuous time. The tutorials cover neural ODEs, CDEs, and SDEs through examples of irregularly observed data, physical dynamics, and generative modeling.
-
----
-
 ## Tutorials
 
 <div class="row row-cols-1 row-cols-md-2 g-3">
@@ -54,7 +48,7 @@ Neural differential equations model how systems evolve in continuous time. The t
       <div class="card h-100 hoverable border">
         <div class="card-body">
           <h3 id="nde-guide-title" class="card-title h4">A Practical Guide to Neural Differential Equations</h3>
-          <p class="card-text text-muted">Eight demos for self-study on continuous-time modeling, irregular observations, and generative models.</p>
+          <p class="card-text text-muted">A self-study guide with visual comparisons of solvers and continuous-time models.</p>
         </div>
       </div>
     </a>
@@ -91,7 +85,7 @@ Neural differential equations model how systems evolve in continuous time. The t
       <div class="card h-100 hoverable border">
         <div class="card-body">
           <h3 id="papers-title" class="card-title h4">Papers</h3>
-          <p class="card-text text-muted">From the original NODE framework to recent NCDE and NSDE variants, including applications in healthcare, industry, finance, and science.</p>
+          <p class="card-text text-muted">Search the bibliography by title or author.</p>
         </div>
       </div>
     </a>
@@ -113,4 +107,4 @@ Neural differential equations model how systems evolve in continuous time. The t
 
 ---
 
-_Maintained by [YongKyung Oh](https://yongkyung-oh.github.io/). Last updated: {{ site.time | date: "%b %Y" }}_
+_Maintained by [YongKyung Oh](https://yongkyung-oh.github.io/)._

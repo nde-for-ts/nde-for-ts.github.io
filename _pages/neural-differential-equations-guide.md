@@ -2,7 +2,7 @@
 layout: page
 title: A Practical Guide to Neural Differential Equations
 seo_title: A Practical Guide to Neural Differential Equations
-description: A self-study guide with eight demos on neural ODEs, CDEs, SDEs, irregular observations, continuous-time generative modeling, and state-space models.
+description: See what changes when observations arrive unevenly, an ODE solver has a fixed budget, or a forecast includes uncertainty.
 permalink: /guide/
 nav: true
 nav_order: 0
@@ -71,15 +71,13 @@ _styles: |
 
 YongKyung Oh · Pusan National University
 
-These materials were prepared for a KSC 2026 tutorial. The session was canceled, and the guide and demos are available for self-study.
+The KSC 2026 tutorial was canceled. The materials are available here for self-study.
 
-## Overview {#abstract}
-
-Neural differential equations use neural networks to model dynamics in continuous time. This guide covers neural ODEs, CDEs, and SDEs for irregular observations, dynamical systems, and generative modeling. Eight visual demos illustrate how observation times, solvers, and model choices affect the result.
+<span id="abstract"></span>
 
 ## Learning a Vector Field
 
-A Neural ODE learns how the state changes and uses a numerical solver to compute its trajectory. Solver choice, stiffness, and adjoint methods affect the cost of learning these dynamics. The two examples below show why the actual observation times matter and how a solver spends a fixed budget of field evaluations.
+A Neural ODE learns how the state changes and uses a numerical solver to compute its trajectory. Compare two solvers under the same budget of field evaluations.
 
 <div class="ksc-demo-grid">
   {% include ksc-demo.liquid id="irregular-observations" number="01" model="Latent ODE" title="What changes when observations arrive unevenly?" asset="irregular-clock" caption="Using the actual time gaps reduces error against this simulated signal from 0.370 to 0.023 RMSE with the same observations and update rule." %}
@@ -122,7 +120,7 @@ A field trained by flow matching can also be used as a CNF.
 
 <h3 id="state-space-models" class="ksc-subhead">State-Space Models</h3>
 
-The training objective and the network backbone are separate choices. A state-space model is a sequence backbone. Holding each input fixed between updates, a zero-order hold, turns the linear state equation dh/dt = Ah + Bu into an exact recurrence. S4 uses structured fixed dynamics. Mamba makes parameters such as the step Δ depend on the input, so the input decides what the state keeps.
+Holding each input fixed between updates (a zero-order hold) gives an exact recurrence for the linear state equation dh/dt = Ah + Bu. S4 uses fixed dynamics. In Mamba, parameters such as the step Δ depend on the input, which changes how much of the previous state carries forward.
 
 <div class="ksc-demo-grid">
   {% include ksc-demo.liquid id="selective-state" number="08" model="State-space model" title="Can a state keep one input it has seen?" asset="selective-state" caption="Both panels apply the same zero-order-hold update h ← e^(−Δ)h + (1 − e^(−Δ))u. With Δ fixed at 0.5, later inputs overwrite the marked value and h ends at 0.09. Choosing Δ from each input (3.0 for the marked input, 0.01 otherwise) keeps h at 0.77." %}
@@ -130,7 +128,7 @@ The training objective and the network backbone are separate choices. A state-sp
 
 ## Choosing a Model
 
-Start with the structure of the problem. An ODE can describe deterministic dynamics or transform a representation. A CDE lets the observation path drive the state. An SDE can model a distribution of possible trajectories. For generation, choose the training objective and sampler together, and choose the network backbone separately. Check the cost and accuracy of the numerical solver.
+For a deterministic trajectory, start with an ODE. If observations should drive the state between measurements, use a CDE with an interpolated input path. Use an SDE when you need a distribution over possible trajectories. Compare solver cost at the accuracy your task requires.
 
 ## Resources
 

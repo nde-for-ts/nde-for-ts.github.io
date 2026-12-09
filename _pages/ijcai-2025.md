@@ -57,7 +57,7 @@ nav_title: IJCAI 2025
 
 ## Overview
 
-Time series modeling often involves non-uniform sampling, missing observations, and continuous dynamics that are awkward for purely discrete-time models. Neural Differential Equations (NDEs) combine neural networks with differential-equation dynamics to model time series in continuous time. This paper reviews NDE methods for time series analysis in three families: Neural Ordinary Differential Equations (NODEs), Neural Controlled Differential Equations (NCDEs), and Neural Stochastic Differential Equations (NSDEs). It covers their mathematical formulations, numerical methods, and applications, with an emphasis on how they model continuous-time dynamics. It also discusses challenges and future research directions.
+The review compares neural ODEs, CDEs, and SDEs for time series with irregular sampling or missing observations.
 
 ---
 

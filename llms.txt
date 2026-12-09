@@ -7,12 +7,10 @@ sitemap: false
 
 > {{ site.description }}
 
-Neural differential equations model continuous-time dynamics. This site covers neural ordinary differential equations (Neural ODEs), neural controlled differential equations (Neural CDEs), and neural stochastic differential equations (Neural SDEs).
-
 ## Pages
 
 {% assign discovery_paths = '/,/guide/,/cikm-2025/,/ijcai-2025/,/papers/,/people/' | split: ',' %}
-{% for discovery_path in discovery_paths %}{% assign resource = site.pages | where: 'url', discovery_path | first %}{% if resource %}- [{% if resource.url == '/' %}{{ site.title }}{% else %}{{ resource.seo_title | default: resource.title }}{% endif %}]({{ resource.url | absolute_url }}): {{ resource.description | default: site.description }}
+{% for discovery_path in discovery_paths %}{% assign resource = site.pages | where: 'url', discovery_path | first %}{% if resource %}- [{% if resource.url == '/' %}{{ site.title }}{% else %}{{ resource.seo_title | default: resource.title }}{% endif %}]({{ resource.url | absolute_url }}){% if resource.url != "/" and resource.description %}: {{ resource.description }}{% endif %}
 {% endif %}{% endfor %}
 ## Related resources
 

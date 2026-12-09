@@ -16,7 +16,7 @@ show_description: false
   "@id": "https://nde-for-ts.github.io/papers/",
   "name": {{ site.title | prepend: "Papers | " | jsonify }},
   "url": "https://nde-for-ts.github.io/papers/",
-  "description": "A curated bibliography of papers on Neural Differential Equations (NODE, NCDE, NSDE) for time series analysis.",
+  "description": {{ page.description | jsonify }},
   "about": "Neural Differential Equations for time series analysis",
   "inLanguage": "en",
   "isPartOf": {
