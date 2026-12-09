@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-a-practical-guide-to-neural-differential-equations",
           title: "A Practical Guide to Neural Differential Equations",
-          description: "A self-study guide with eight demos on neural ODEs, CDEs, SDEs, irregular observations, continuous-time generative modeling, and state-space models.",
+          description: "See what changes when observations arrive unevenly, an ODE solver has a fixed budget, or a forecast includes uncertainty.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/guide/";
